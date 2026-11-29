@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Caches and testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+ENV*/
+
+# Secrets and environment configurations
+.env
+.env.*
+!.env.example
+
+# IDEs and editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Generated experiment artifacts and runtime logs
+logs/*
+!logs/.gitkeep
+results/*.jsonl
+!results/FINAL_RESULTS.md
+!results/metrics.json
+!results/confidence_intervals.json
+!results/mcnemar.json
+!results/threshold_tuning.md
+!results/phase3_grid_20q.jsonl
+artifacts/
+scifact_raw/
+node_modules/
+frontend/dist/
+*.exe
+*.docx
+~$*
+scratch/
+
+# Explicitly ensure research dataset is tracked
+!mas_scifact_dataset.json

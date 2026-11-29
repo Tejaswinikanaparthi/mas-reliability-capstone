@@ -1,0 +1,11 @@
+# torch + sentence-transformers are required for peer-consistency and retrieval tests
+pydantic>=2.0
+pytest>=7.0
+scikit-learn>=1.3.0
+sentence-transformers>=2.2.0
+transformers>=4.30.0
+torch>=2.0.0
+numpy>=1.24.0
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+requests>=2.28.0

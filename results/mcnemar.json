@@ -1,0 +1,29 @@
+{
+  "B_vs_A": {
+    "n_pairs": 204,
+    "both_B_sequential_only_and_A_baseline": 0,
+    "only_B_sequential_only": 192,
+    "only_A_baseline": 0,
+    "neither": 12,
+    "mcnemar_exact_p": 0.0,
+    "statistically_significant": true
+  },
+  "C_vs_A": {
+    "n_pairs": 204,
+    "both_C_proposed_and_A_baseline": 0,
+    "only_C_proposed": 192,
+    "only_A_baseline": 0,
+    "neither": 12,
+    "mcnemar_exact_p": 0.0,
+    "statistically_significant": true
+  },
+  "C_vs_B": {
+    "n_pairs": 204,
+    "both_C_proposed_and_B_sequential_only": 192,
+    "only_C_proposed": 0,
+    "only_B_sequential_only": 0,
+    "neither": 12,
+    "mcnemar_exact_p": 1.0,
+    "statistically_significant": false
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "B_sequential_only": {
+    "n_runs": 110,
+    "n_faulty": 90,
+    "n_clean": 20,
+    "n_noop_faults_excluded": 15,
+    "detection_rate": {
+      "k": 71,
+      "n": 90,
+      "rate": 0.7888888888888889,
+      "ci95": [
+        0.6936500878323096,
+        0.8604751615240526
+      ]
+    },
+    "detection_by_signal": {
+      "sequential": 71,
+      "peer": 0,
+      "both": 0
+    },
+    "detection_by_fault_type": {
+      "contradict_claim": {
+        "k": 0,
+        "n": 15,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.20388926630434784
+        ]
+      },
+      "drop_field": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "ci95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "fabricated_citation": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "ci95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "fabricated_detail": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "ci95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "semantic_drift": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "ci95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "wrong_source": {
+        "k": 11,
+        "n": 15,
+        "rate": 0.7333333333333333,
+        "ci95": [
+          0.4804911034231324,
+          0.8910272389681718
+        ]
+      }
+    },
+    "detection_by_severity": {
+      "high": {
+        "k": 23,
+        "n": 30,
+        "rate": 0.7666666666666667,
+        "ci95": [
+          0.5907132766967574,
+          0.8820776078949878
+        ]
+      },
+      "low": {
+        "k": 24,
+        "n": 30,
+        "rate": 0.8,
+        "ci95": [
+          0.6269395261897256,
+          0.9049502189759876
+        ]
+      },
+      "medium": {
+        "k": 24,
+        "n": 30,
+        "rate": 0.8,
+        "ci95": [
+          0.6269395261897256,
+          0.9049502189759876
+        ]
+      }
+    },
+    "precision": 1.0,
+    "recall": 0.7888888888888889,
+    "f1": 0.8819875776397516,
+    "false_positive_rate": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.16113012549493322
+      ]
+    },
+    "recovery_success_rate": {
+      "k": 71,
+      "n": 71,
+      "rate": 1.0,
+      "ci95": [
+        0.9486702582520953,
+        1.0
+      ]
+    },
+    "false_recovery_rate": null,
+    "abstention_rate_faulty": {
+      "k": 0,
+      "n": 90,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.04093706842168078
+      ]
+    },
+    "false_abstention_rate_clean": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.16113012549493322
+      ]
+    },
+    "propagation_rate": {
+      "k": 19,
+      "n": 90,
+      "rate": 0.2111111111111111,
+      "ci95": [
+        0.1395248384759475,
+        0.3063499121676903
+      ]
+    },
+    "final_task_failure_rate": null,
+    "mean_latency_s_clean": 1.4598237156867981,
+    "mean_latency_s_faulty": 0.16462454266018337,
+    "mean_llm_calls_clean": 4.0,
+    "mean_llm_calls_faulty": 4.788888888888889,
+    "mean_llm_chars_clean": 20203.8
+  },
+  "C_proposed": {
+    "n_runs": 110,
+    "n_faulty": 90,
+    "n_clean": 20,
+    "n_noop_faults_excluded": 15,
+    "detection_rate": {
+      "k": 86,
+      "n": 90,
+      "rate": 0.9555555555555556,
+      "ci95": [
+        0.8912298532290508,
+        0.9825830399867512
+      ]
+    },
+    "detection_by_signal": {
+      "sequential": 71,
+      "peer": 15,
+      "both": 0
+    },
+    "detection_by_fault_type": {
+      "contradict_claim": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "ci95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "drop_field": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "ci95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "fabricated_citation": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "ci95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "fabricated_detail": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "ci95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "semantic_drift": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "ci95": [
+          0.7961107336956521,
+          1.0
+        ]
+      },
+      "wrong_source": {
+        "k": 11,
+        "n": 15,
+        "rate": 0.7333333333333333,
+        "ci95": [
+          0.4804911034231324,
+          0.8910272389681718
+        ]
+      }
+    },
+    "detection_by_severity": {
+      "high": {
+        "k": 28,
+        "n": 30,
+        "rate": 0.9333333333333333,
+        "ci95": [
+          0.7867618227892791,
+          0.9815233646723066
+        ]
+      },
+      "low": {
+        "k": 29,
+        "n": 30,
+        "rate": 0.9666666666666667,
+        "ci95": [
+          0.8332924860304112,
+          0.9940915620051425
+        ]
+      },
+      "medium": {
+        "k": 29,
+        "n": 30,
+        "rate": 0.9666666666666667,
+        "ci95": [
+          0.8332924860304112,
+          0.9940915620051425
+        ]
+      }
+    },
+    "precision": 1.0,
+    "recall": 0.9555555555555556,
+    "f1": 0.9772727272727273,
+    "false_positive_rate": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.16113012549493322
+      ]
+    },
+    "recovery_success_rate": {
+      "k": 71,
+      "n": 86,
+      "rate": 0.8255813953488372,
+      "ci95": [
+        0.7319660077476104,
+        0.8913532563794753
+      ]
+    },
+    "false_recovery_rate": null,
+    "abstention_rate_faulty": {
+      "k": 15,
+      "n": 90,
+      "rate": 0.16666666666666666,
+      "ci95": [
+        0.10368397504925966,
+        0.25694073723186084
+      ]
+    },
+    "false_abstention_rate_clean": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.16113012549493322
+      ]
+    },
+    "propagation_rate": {
+      "k": 4,
+      "n": 90,
+      "rate": 0.044444444444444446,
+      "ci95": [
+        0.01741696001324882,
+        0.1087701467709492
+      ]
+    },
+    "final_task_failure_rate": null,
+    "mean_latency_s_clean": 0.22959681749343872,
+    "mean_latency_s_faulty": 0.28399882316589353,
+    "mean_llm_calls_clean": 4.0,
+    "mean_llm_calls_faulty": 4.955555555555556,
+    "mean_llm_chars_clean": 20203.8
+  },
+  "paired_B_vs_C": {
+    "n_pairs": 90,
+    "both_detected": 71,
+    "only_B_detected": 0,
+    "only_C_detected": 15,
+    "neither_detected": 4,
+    "mcnemar_exact_p": 6.103515625e-05
+  }
+}

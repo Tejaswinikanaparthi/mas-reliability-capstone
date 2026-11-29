@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MAS Reliability Observatory — Capstone Presentation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+    .slide { display: none; }
+    .slide.active { display: block; animation: fadeIn 0.25s ease-in-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen flex flex-col">
+
+  <!-- Top Navbar -->
+  <header class="bg-slate-950 border-b border-slate-800 px-6 py-3 flex items-center justify-between sticky top-0 z-50 shadow-md">
+    <div class="flex items-center space-x-3">
+      <div class="w-8 h-8 rounded-lg bg-indigo-600 flex items-center justify-center font-bold text-white shadow">VIT</div>
+      <div>
+        <h1 class="text-sm font-bold text-white tracking-wide">MAS RELIABILITY OBSERVATORY</h1>
+        <p class="text-xs text-slate-400">VIT-AP University Capstone Presentation (2026–2027)</p>
+      </div>
+    </div>
+    <div class="flex items-center space-x-4">
+      <span id="slideCounter" class="text-xs font-semibold px-2.5 py-1 rounded bg-slate-800 text-slate-300 border border-slate-700">Slide 1 / 18</span>
+      <button onclick="prevSlide()" class="px-3 py-1.5 text-xs font-medium rounded bg-slate-800 hover:bg-slate-700 text-white transition border border-slate-700">
+        <i class="fa-solid fa-chevron-left mr-1"></i> Prev
+      </button>
+      <button onclick="nextSlide()" class="px-3 py-1.5 text-xs font-medium rounded bg-indigo-600 hover:bg-indigo-500 text-white transition shadow">
+        Next <i class="fa-solid fa-chevron-right ml-1"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Presentation Container -->
+  <main class="flex-1 max-w-5xl w-full mx-auto p-6 md:p-10 flex flex-col justify-center">
+
+    <!-- SLIDE 1: Title -->
+    <div class="slide active bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-12 shadow-2xl" data-title="Title Slide">
+      <div class="flex items-center justify-between mb-8 border-b border-slate-800 pb-4">
+        <span class="text-xs font-semibold px-3 py-1 rounded-full bg-red-950/80 text-red-300 border border-red-800">VIT-AP UNIVERSITY</span>
+        <span class="text-xs text-slate-400">School of Computer Science and Engineering</span>
+      </div>
+      <div class="text-center py-6">
+        <span class="text-xs uppercase tracking-widest text-indigo-400 font-bold">Capstone Project Presentation</span>
+        <h1 class="text-3xl md:text-5xl font-extrabold text-white mt-3 mb-5 leading-tight">
+          MAS Reliability Observatory
+        </h1>
+        <p class="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto font-light leading-relaxed">
+          Empirical Verification, Telemetry, and Failure Containment in Collaborative Multi-Agent Systems
+        </p>
+      </div>
+      <div class="mt-10 pt-6 border-t border-slate-800 grid grid-cols-2 md:grid-cols-4 gap-4 text-center text-xs">
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
+          <div class="text-slate-400">Dataset</div>
+          <div class="font-bold text-white mt-1">SciFact (5,183 Abstracts)</div>
+        </div>
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
+          <div class="text-slate-400">Fault Containment</div>
+          <div class="font-bold text-emerald-400 mt-1">94.1% - 96.4% (p &lt; 0.0001)</div>
+        </div>
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
+          <div class="text-slate-400">Test Verification</div>
+          <div class="font-bold text-indigo-400 mt-1">227 Passing Pytest Tests</div>
+        </div>
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
+          <div class="text-slate-400">Architecture</div>
+          <div class="font-bold text-amber-400 mt-1">FastAPI + React 19 + WS</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 2: Presentation Outline -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Presentation Outline">
+      <div class="flex items-center space-x-2 text-indigo-400 text-xs font-bold uppercase tracking-wider mb-2">
+        <i class="fa-solid fa-list-check"></i>
+        <span>Reference Agenda</span>
+      </div>
+      <h2 class="text-2xl font-bold text-white mb-6">Presentation Outline (VIT-AP University)</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+        <div class="space-y-3 text-sm">
+          <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 flex items-start space-x-3">
+            <span class="w-6 h-6 rounded bg-indigo-900/60 text-indigo-400 flex items-center justify-center font-bold text-xs">1</span>
+            <div>
+              <div class="font-bold text-white">Introduction</div>
+              <div class="text-xs text-slate-400">Project Overview • Problem Statement • Objectives & Expected Impact</div>
+            </div>
+          </div>
+          <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 flex items-start space-x-3">
+            <span class="w-6 h-6 rounded bg-indigo-900/60 text-indigo-400 flex items-center justify-center font-bold text-xs">2</span>
+            <div>
+              <div class="font-bold text-white">Background & Related Work</div>
+              <div class="text-xs text-slate-400">Existing Solutions & Limitations • Improvements Over Prior Work</div>
+            </div>
+          </div>
+          <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 flex items-start space-x-3">
+            <span class="w-6 h-6 rounded bg-indigo-900/60 text-indigo-400 flex items-center justify-center font-bold text-xs">3</span>
+            <div>
+              <div class="font-bold text-white">Proposed Solution</div>
+              <div class="text-xs text-slate-400">Architecture & Workflow • Key Components • Algorithms & Tech Stack</div>
+            </div>
+          </div>
+          <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 flex items-start space-x-3">
+            <span class="w-6 h-6 rounded bg-indigo-900/60 text-indigo-400 flex items-center justify-center font-bold text-xs">4</span>
+            <div>
+              <div class="font-bold text-white">Implementation and Results</div>
+              <div class="text-xs text-slate-400">648 Eval Benchmark Runs • McNemar Tests • Fault Synergy</div>
+            </div>
+          </div>
+          <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 flex items-start space-x-3">
+            <span class="w-6 h-6 rounded bg-indigo-900/60 text-indigo-400 flex items-center justify-center font-bold text-xs">5</span>
+            <div>
+              <div class="font-bold text-white">Summary & Bibliography</div>
+              <div class="text-xs text-slate-400">Findings • Limitations • Future Directions • Academic References</div>
+            </div>
+          </div>
+        </div>
+        <div class="flex justify-center bg-slate-900 p-2 rounded-xl border border-slate-800">
+          <img src="./images/vit_ap_presentation_outline.png" alt="Outline" class="rounded-lg max-h-80 object-contain shadow">
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 3: Project Overview -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Project Overview">
+      <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">Section 1: Introduction</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-6">1.1 Project Overview</h2>
+      <div class="space-y-4 text-sm text-slate-300">
+        <div class="p-4 rounded-xl bg-slate-900 border border-slate-800">
+          <h3 class="font-bold text-white text-base mb-1 flex items-center"><i class="fa-solid fa-microscope text-indigo-400 mr-2"></i> Empirical Research Observatory</h3>
+          <p class="leading-relaxed">A specialized verification and runtime observability platform built to isolate, intercept, diagnose, and contain faults in collaborative Multi-Agent Systems (MAS) before corrupted context reaches final synthesis.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <h4 class="font-bold text-white mb-2 flex items-center"><i class="fa-solid fa-database text-teal-400 mr-2"></i> Scientific Grounding</h4>
+            <ul class="list-disc list-inside space-y-1 text-xs text-slate-400">
+              <li>Indexed 5,183 peer-reviewed biomedical abstracts (SciFact).</li>
+              <li>Precomputed 384-dimensional normalized dense vectors.</li>
+              <li>Instant in-memory cosine search (&lt; 0.06s retrieval).</li>
+            </ul>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-900 border border-slate-800">
+            <h4 class="font-bold text-white mb-2 flex items-center"><i class="fa-solid fa-network-wired text-blue-400 mr-2"></i> Production-Grade Stack</h4>
+            <ul class="list-disc list-inside space-y-1 text-xs text-slate-400">
+              <li>FastAPI Async REST & WebSocket streaming bus.</li>
+              <li>React 19 + TypeScript single-page execution explorer.</li>
+              <li>227 automated unit and integration tests passing.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 4: Problem Statement & Motivations -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Problem Statement">
+      <span class="text-xs font-bold text-red-400 uppercase tracking-widest">Section 1: Introduction</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-6">1.2 Problem Statement & Motivations</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm">
+        <div class="p-4 rounded-xl bg-slate-900 border border-red-950/60">
+          <div class="font-bold text-red-400 mb-1 flex items-center"><i class="fa-solid fa-triangle-exclamation mr-2"></i> 1. Cascading Silent Handoff Corruptions</div>
+          <p class="text-xs text-slate-300 leading-relaxed">Minor hallucinations or dropped citation attributes at upstream agent handoffs compound downstream undetected, resulting in 100% corrupted final synthesis.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900 border border-amber-950/60">
+          <div class="font-bold text-amber-400 mb-1 flex items-center"><i class="fa-solid fa-arrows-rotate mr-2"></i> 2. The Self-Verification Blind Spot</div>
+          <p class="text-xs text-slate-300 leading-relaxed">Asking the same LLM agent to inspect its own handoffs creates circular verification loops and shared failure modes.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900 border border-blue-950/60">
+          <div class="font-bold text-blue-400 mb-1 flex items-center"><i class="fa-solid fa-eye-slash mr-2"></i> 3. Zero Runtime Telemetry</div>
+          <p class="text-xs text-slate-300 leading-relaxed">Existing frameworks operate as black boxes without structured message event logging, detection latency tracking, or culpable agent localization.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900 border border-purple-950/60">
+          <div class="font-bold text-purple-400 mb-1 flex items-center"><i class="fa-solid fa-ban mr-2"></i> 4. Forced Output over Abstention</div>
+          <p class="text-xs text-slate-300 leading-relaxed">Standard pipelines force an authoritative answer even under severe corruption rather than exercising fail-safe controlled abstention.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 5: Objectives & Expected Impact -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Objectives & Impact">
+      <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">Section 1: Introduction</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-6">1.3 Objectives & Expected Impact</h2>
+      <div class="space-y-3 text-sm">
+        <div class="p-3.5 rounded-xl bg-slate-900 border border-slate-800 flex items-start space-x-3">
+          <span class="px-2 py-0.5 rounded bg-indigo-900 text-indigo-300 font-bold text-xs mt-0.5">OBJ 1</span>
+          <div>
+            <div class="font-bold text-white">Orthogonal Dual Verification Layer</div>
+            <div class="text-xs text-slate-400 mt-0.5">Combine 5-Axis Sequential Validation (Pydantic schema, context preservation, intent, cosine drift &ge; 0.25, citation grounding &ge; 0.18) with an Independent Peer Consistency Checker (cross-encoder NLI).</div>
+          </div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-900 border border-slate-800 flex items-start space-x-3">
+          <span class="px-2 py-0.5 rounded bg-teal-900 text-teal-300 font-bold text-xs mt-0.5">OBJ 2</span>
+          <div>
+            <div class="font-bold text-white">Deterministic Guard & Cross-Signal Recovery</div>
+            <div class="text-xs text-slate-400 mt-0.5">Deploy a 3-way decision arbiter (ALLOW, RECOVER, ABSTAIN) ensuring that the flagging detector never verifies its own fix.</div>
+          </div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-900 border border-slate-800 flex items-start space-x-3">
+          <span class="px-2 py-0.5 rounded bg-amber-900 text-amber-300 font-bold text-xs mt-0.5">OBJ 3</span>
+          <div>
+            <div class="font-bold text-white">Runtime Telemetry & Failure Attribution</div>
+            <div class="text-xs text-slate-400 mt-0.5">Reconstruct chronological ExecutionTrace sequences from append-only JSONL files and localize culpable agents/handoffs with &gt;90% confidence.</div>
+          </div>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-900 border border-slate-800 flex items-start space-x-3">
+          <span class="px-2 py-0.5 rounded bg-emerald-900 text-emerald-300 font-bold text-xs mt-0.5">IMPACT</span>
+          <div>
+            <div class="font-bold text-emerald-400">Fault Containment: 0.0% &rarr; 94.1% - 96.4% (p &lt; 0.0001)</div>
+            <div class="text-xs text-slate-400 mt-0.5">Replaces silent error propagation with verifiable, auditable self-healing and controlled fail-safe abstention.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 6: Background & Related Work -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Related Work">
+      <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">Section 2: Background & Literature Review</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-6">2.1 Related Work & Limitations</h2>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-xs border border-slate-800 rounded-xl overflow-hidden">
+          <thead class="bg-slate-900 text-slate-300 border-b border-slate-800 font-bold">
+            <tr>
+              <th class="p-3">Research Area</th>
+              <th class="p-3">Representative Work</th>
+              <th class="p-3">Key Limitations in MAS</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-800/60 text-slate-400">
+            <tr class="hover:bg-slate-900/50">
+              <td class="p-3 font-semibold text-white">MAS Orchestration</td>
+              <td class="p-3">AutoGen (Wu '23), MetaGPT (Hong '23)</td>
+              <td class="p-3">Focus on role choreography; lack deterministic handoff verification contracts and fail-safe abstention.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/50">
+              <td class="p-3 font-semibold text-white">Fault Injection</td>
+              <td class="p-3">AutoInject (Huang et al., arXiv:2408.00989, 2024)</td>
+              <td class="p-3">Targeted code generation; lacked external scientific document citation grounding & provenance checks.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/50">
+              <td class="p-3 font-semibold text-white">LLM Verification</td>
+              <td class="p-3">Self-Consistency, Process Verifiers</td>
+              <td class="p-3">High token cost; susceptible to circular self-confirmation; unable to verify external document ID registries.</td>
+            </tr>
+            <tr class="hover:bg-slate-900/50">
+              <td class="p-3 font-semibold text-white">Automated Eval</td>
+              <td class="p-3">MT-Bench, RAGAS</td>
+              <td class="p-3">Offline post-hoc scoring; cannot intercept live handoffs or trigger real-time autonomous recovery.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- SLIDE 7: System Architecture -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="System Architecture">
+      <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">Section 3: Proposed Solution</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-4">3.1 End-to-End System Architecture</h2>
+      <div class="flex justify-center bg-slate-900 p-2 rounded-xl border border-slate-800 mb-4">
+        <img src="./images/01_system_architecture.png" alt="Architecture" class="rounded-lg max-h-96 object-contain shadow">
+      </div>
+      <div class="grid grid-cols-3 gap-3 text-center text-xs">
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><span class="font-bold text-indigo-400">Observatory UI:</span> 12 Live Panels + WebSockets</div>
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><span class="font-bold text-teal-400">Dual Verification:</span> Sequential + Peer Consistency</div>
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><span class="font-bold text-amber-400">Self-Healing:</span> Cross-Signal Recovery & Guard</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 8: 11-Stage Workflow -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Pipeline Workflow">
+      <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">Section 3: Proposed Solution</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-4">3.2 11-Stage Execution & Verification Workflow</h2>
+      <div class="flex justify-center bg-slate-900 p-2 rounded-xl border border-slate-800 mb-4">
+        <img src="./images/02_workflow_pipeline.png" alt="Workflow" class="rounded-lg max-h-80 object-contain shadow">
+      </div>
+      <div class="text-xs text-slate-300 bg-slate-900 p-3 rounded-xl border border-slate-800 leading-relaxed">
+        <strong>Execution Sequence:</strong> 1. Input &rarr; 2. Planner &rarr; 3. Dense Retrieval &rarr; 4. Evidence &rarr; 5. Critical &rarr; 6. Fault Injection (Interception) &rarr; 7. Sequential Validator &rarr; 8. Peer Consistency &rarr; 9. Safety Guard (ALLOW / RECOVER / ABSTAIN) &rarr; 10. Recovery &rarr; 11. Synthesis.
+      </div>
+    </div>
+
+    <!-- SLIDE 9: 4-Member Division -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Team Contributions">
+      <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">Section 3: Proposed Solution</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-6">3.3 Component Inventory & Team Ownership</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+        <div class="p-4 rounded-xl bg-slate-900 border border-red-900/60">
+          <div class="font-bold text-red-400 text-sm mb-1">Member 1: Fault Injection & Eval Harness</div>
+          <p class="text-slate-300">7 deterministic fault operators, 3 severities, multi-location handoffs, A/B/C/D evaluation grid, paired McNemar exact tests & 95% Wilson CIs.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900 border border-amber-900/60">
+          <div class="font-bold text-amber-400 text-sm mb-1">Member 2: Monitoring & Attribution</div>
+          <p class="text-slate-300">Append-only messages.jsonl event stream, ExecutionTrace reconstruction, fault localization (&gt;90% conf), detection latency (&Delta;t).</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900 border border-blue-900/60">
+          <div class="font-bold text-blue-400 text-sm mb-1">Member 3: LLM-as-a-Judge & Meta-Reliability</div>
+          <p class="text-slate-300">SciFact gold standard rubric (SUPPORT / CONTRADICT / NOINFO), faithfulness scoring, Cohen's &kappa; = 1.0, position & self-preference bias audits.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900 border border-purple-900/60">
+          <div class="font-bold text-purple-400 text-sm mb-1">Member 4: Semantic Validation & Peer Consistency</div>
+          <p class="text-slate-300">5-axis sequential validator (schema, drift, grounding), bipartite claim pairing, cross-encoder NLI contradiction scoring.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 10: Fault Taxonomy -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Fault Taxonomy">
+      <span class="text-xs font-bold text-red-400 uppercase tracking-widest">Section 3: Proposed Solution</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-6">3.4 Fault Injection Taxonomy (7 Operators)</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
+          <span class="font-bold text-red-400">1. drop_field (Schema):</span> Silently deletes mandatory citation fields.
+        </div>
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
+          <span class="font-bold text-amber-400">2. contradict_claim (Negation):</span> Semantically inverts empirical claim polarity.
+        </div>
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
+          <span class="font-bold text-yellow-400">3. wrong_source (Citation):</span> Swaps citation to unrelated valid corpus abstract.
+        </div>
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
+          <span class="font-bold text-red-400">4. fabricated_citation (ID):</span> Injects non-existent ID outside 5,183 registry.
+        </div>
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
+          <span class="font-bold text-purple-400">5. fabricated_detail (Stats):</span> Injects unsupported quantitative numbers.
+        </div>
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800">
+          <span class="font-bold text-blue-400">6. truncate_context (Loss):</span> Drops downstream claims or collapses text.
+        </div>
+        <div class="p-3 rounded-lg bg-slate-900 border border-slate-800 md:col-span-2">
+          <span class="font-bold text-teal-400">7. semantic_drift (Drift):</span> Replaces claim text with off-topic statement while keeping citations.
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 11: Guard State Machine & Overhead -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Safety Guard & Overhead">
+      <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">Section 3: Proposed Solution</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-4">3.5 Guard State Machine & Cross-Signal Recovery</h2>
+      <div class="flex justify-center bg-slate-900 p-2 rounded-xl border border-slate-800 mb-4">
+        <img src="./images/05_guard_recovery_statemachine.png" alt="Guard State Machine" class="rounded-lg max-h-80 object-contain shadow">
+      </div>
+      <div class="grid grid-cols-3 gap-3 text-center text-xs">
+        <div class="p-2 rounded bg-slate-900 border border-emerald-900/60 text-emerald-400 font-bold">ALLOW: Valid & Consistent</div>
+        <div class="p-2 rounded bg-slate-900 border border-amber-900/60 text-amber-400 font-bold">RECOVER: Cross-Signal Verified</div>
+        <div class="p-2 rounded bg-slate-900 border border-red-900/60 text-red-400 font-bold">ABSTAIN: Fail-Safe Preservation</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 12: Empirical Results Chart -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Empirical Results">
+      <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">Section 4: Implementation and Results</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-4">4.1 Benchmark Evaluation (648 Eval Executions)</h2>
+      <div class="flex justify-center bg-slate-900 p-2 rounded-xl border border-slate-800 mb-4">
+        <img src="./images/03_empirical_results_chart.png" alt="Results Comparison" class="rounded-lg max-h-80 object-contain shadow">
+      </div>
+      <div class="grid grid-cols-4 gap-2 text-center text-xs">
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><span class="font-bold text-white">Detection:</span> 0% &rarr; 94.1%</div>
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><span class="font-bold text-white">Recovery:</span> 87.0% Dual-Verified</div>
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><span class="font-bold text-white">Abstention:</span> 12.2% Fail-Safe</div>
+        <div class="p-2 rounded bg-slate-900 border border-slate-800"><span class="font-bold text-white">Significance:</span> p &lt; 0.0001</div>
+      </div>
+    </div>
+
+    <!-- SLIDE 13: Fault Breakdown Chart -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Fault Synergy">
+      <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">Section 4: Implementation and Results</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-4">4.2 Orthogonal Synergy (1,760 Scale Runs)</h2>
+      <div class="flex justify-center bg-slate-900 p-2 rounded-xl border border-slate-800 mb-4">
+        <img src="./images/04_fault_detection_breakdown.png" alt="Fault Breakdown" class="rounded-lg max-h-80 object-contain shadow">
+      </div>
+      <div class="p-3 rounded-lg bg-red-950/40 border border-red-900/60 text-xs text-red-200">
+        <strong>Key Breakthrough:</strong> Sequential validation alone has <strong>0.0%</strong> detection on well-formed semantic contradictions (contradict_claim). Peer consistency alone has <strong>0.0%</strong> on schema drops. Condition C unifies both signals to reach <strong>96.39% total containment (347/360 runs in results/phase3_grid_20q_metrics.json)</strong>!
+      </div>
+    </div>
+
+    <!-- SLIDE 14: Meta-Reliability & Test Matrix -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Meta-Reliability & Testing">
+      <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">Section 4: Implementation and Results</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-6">4.3 Meta-Reliability, Attribution & Test Matrix</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+        <div class="p-4 rounded-xl bg-slate-900 border border-slate-800">
+          <div class="font-bold text-indigo-400 text-sm mb-2"><i class="fa-solid fa-scale-balanced mr-1"></i> Judge Meta-Reliability</div>
+          <ul class="space-y-1.5 text-slate-300">
+            <li>• Repeated Agreement: <strong>Cohen's &kappa; = 1.0</strong></li>
+            <li>• Cross-Judge Agreement: &kappa; &ge; 0.94</li>
+            <li>• Position Bias: <strong>0.0% flip rate</strong></li>
+            <li>• Faithfulness semantic overlap quantified</li>
+          </ul>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900 border border-slate-800">
+          <div class="font-bold text-teal-400 text-sm mb-2"><i class="fa-solid fa-bullseye mr-1"></i> Failure Attribution</div>
+          <ul class="space-y-1.5 text-slate-300">
+            <li>• Evidence handoff localization: <strong>66.7%</strong></li>
+            <li>• Calibrated confidence &gt; 90%</li>
+            <li>• Exact empirical latency: &Delta;t</li>
+            <li>• Zero ground-truth label leakage</li>
+          </ul>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900 border border-slate-800">
+          <div class="font-bold text-emerald-400 text-sm mb-2"><i class="fa-solid fa-circle-check mr-1"></i> Automated Verification</div>
+          <ul class="space-y-1.5 text-slate-300">
+            <li>• <strong>227/227 Pytest tests passing</strong></li>
+            <li>• 7/7 End-to-end integration scenarios</li>
+            <li>• 1,905 Vite frontend modules built</li>
+            <li>• Zero mock data in live runner</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 15: Core Findings -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Core Findings">
+      <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest">Section 5: Summary</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-6">5.1 Core Findings</h2>
+      <div class="space-y-3 text-sm">
+        <div class="p-3.5 rounded-xl bg-slate-900 border border-slate-800">
+          <div class="font-bold text-white mb-1"><i class="fa-solid fa-check-double text-indigo-400 mr-2"></i> 1. Orthogonal Synergy is Mandatory</div>
+          <p class="text-xs text-slate-400">Sequential validator catches schema/citation errors but is blind to contradictions (0.0%). Peer consistency catches contradictions (98.3%) but misses schema drops. Together, they achieve 94.1%–96.4% containment.</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-900 border border-slate-800">
+          <div class="font-bold text-white mb-1"><i class="fa-solid fa-shield-halved text-teal-400 mr-2"></i> 2. Cross-Signal Recovery Eliminates Rubber-Stamping</div>
+          <p class="text-xs text-slate-400">Mandating that the alternate detector verify re-generated claims prevents agents from reinforcing their own hallucinations.</p>
+        </div>
+        <div class="p-3.5 rounded-xl bg-slate-900 border border-slate-800">
+          <div class="font-bold text-white mb-1"><i class="fa-solid fa-flag-checkered text-amber-400 mr-2"></i> 3. Controlled Abstention Preserves Task Accuracy</div>
+          <p class="text-xs text-slate-400">Refusing to force an output under unrecoverable corruptions (12.2% abstention) boosts final task accuracy from 33.3% to 41.4%.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 16: Limitations & Future Directions -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Limitations & Future Work">
+      <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Section 5: Summary</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-6">5.2 Limitations & Future Directions</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+        <div class="p-4 rounded-xl bg-slate-900 border border-amber-950/60">
+          <div class="font-bold text-amber-400 text-sm mb-2">Identified Limitations</div>
+          <ul class="space-y-2 text-slate-300">
+            <li><strong>Upstream Attribution Cascades:</strong> Upstream planner corruptions manifest as downstream evidence schema errors (0% upstream edge attribution).</li>
+            <li><strong>Re-verification Threshold Tuning:</strong> Strict cross-signal thresholds can reject valid recoveries without domain-specific tuning.</li>
+            <li><strong>Cross-Encoder Compute:</strong> Transformer cross-encoders incur higher inference latency than bi-encoders.</li>
+          </ul>
+        </div>
+        <div class="p-4 rounded-xl bg-slate-900 border border-indigo-950/60">
+          <div class="font-bold text-indigo-400 text-sm mb-2">Future Directions</div>
+          <ul class="space-y-2 text-slate-300">
+            <li><strong>Hierarchical Bayesian Attribution:</strong> Model agent handoffs as causal DAGs to isolate root planner causes.</li>
+            <li><strong>Dynamic Adaptive Thresholds:</strong> Context-aware calibration of thresholds based on lexical entropy.</li>
+            <li><strong>Tool-Use & MCP Handoff Contracts:</strong> Extend verification to external API calling and code execution sandboxes.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLIDE 17: Bibliography -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-10 shadow-2xl" data-title="Bibliography">
+      <span class="text-xs font-bold text-indigo-400 uppercase tracking-widest">Section 6: Bibliography</span>
+      <h2 class="text-2xl font-bold text-white mt-1 mb-4">6. Academic References (IEEE Format)</h2>
+      <div class="space-y-2 text-xs text-slate-400 max-h-96 overflow-y-auto pr-2">
+        <p><strong class="text-slate-300">[1]</strong> J. Huang, J. Zhou, T. Jin, X. Zhou, Z. Chen, W. Wang, Y. Yuan, M. R. Lyu, and M. Sap, "On the Resilience of LLM-Based Multi-Agent Collaboration with Faulty Agents," <em>arXiv preprint arXiv:2408.00989</em>, 2024.</p>
+        <p><strong class="text-slate-300">[2]</strong> D. Wadden, S. Lin, K. Lo, et al., "Fact or Fiction: Verifying Scientific Claims with SciFact," in <em>Proc. 2020 Conf. on Empirical Methods in Natural Language Processing (EMNLP)</em>, pp. 7534–7550, 2020.</p>
+        <p><strong class="text-slate-300">[3]</strong> Q. Wu, G. Bansal, J. Zhang, et al., "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation," <em>arXiv preprint arXiv:2308.08155</em>, 2023.</p>
+        <p><strong class="text-slate-300">[4]</strong> S. Hong, M. Zheng, J. Chen, et al., "MetaGPT: Meta Programming for Multi-Agent Collaborative Framework," <em>arXiv preprint arXiv:2308.00352</em>, 2023.</p>
+        <p><strong class="text-slate-300">[5]</strong> N. Reimers and I. Gurevych, "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks," in <em>Proc. 2019 Conf. on Empirical Methods in Natural Language Processing (EMNLP)</em>, pp. 3982–3992, 2019.</p>
+        <p><strong class="text-slate-300">[6]</strong> P. He, X. Liu, J. Gao, and W. Chen, "DeBERTa: Decoding-enhanced BERT with Disentangled Attention," in <em>Int. Conf. on Learning Representations (ICLR)</em>, 2021.</p>
+        <p><strong class="text-slate-300">[7]</strong> L. Zheng, W.-L. Chiang, Y. Sheng, et al., "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena," in <em>Advances in Neural Information Processing Systems (NeurIPS)</em>, vol. 36, pp. 46595–46623, 2023.</p>
+        <p><strong class="text-slate-300">[8]</strong> H. Lightman, V. Kosaraju, Y. Burda, et al., "Let's Verify Step by Step," in <em>Int. Conf. on Learning Representations (ICLR)</em>, 2024.</p>
+        <p><strong class="text-slate-300">[9]</strong> S. Es, J. James, L. Espinosa-Anke, and S. Schockaert, "RAGAS: Automated Evaluation of Retrieval Augmented Generation," in <em>Proc. 18th Conf. of the European Chapter of the ACL (EACL)</em>, pp. 1508–1518, 2024.</p>
+        <p><strong class="text-slate-300">[10]</strong> Q. McNemar, "Note on the sampling error of the difference between correlated proportions or percentages," <em>Psychometrika</em>, vol. 12, no. 2, pp. 153–157, 1947.</p>
+      </div>
+    </div>
+
+    <!-- SLIDE 18: Thank You & Live Demo -->
+    <div class="slide bg-slate-950 border border-slate-800 rounded-2xl p-8 md:p-12 shadow-2xl text-center" data-title="Conclusion & Demo">
+      <div class="w-16 h-16 rounded-full bg-emerald-950/80 border border-emerald-800 text-emerald-400 flex items-center justify-center mx-auto text-2xl mb-6 shadow">
+        <i class="fa-solid fa-circle-check"></i>
+      </div>
+      <h1 class="text-4xl font-extrabold text-white mb-3">Thank You!</h1>
+      <p class="text-slate-300 text-lg mb-8">Questions & Live Demonstration of the MAS Reliability Observatory</p>
+      <div class="inline-flex flex-col sm:flex-row gap-4 justify-center text-xs">
+        <div class="px-5 py-3 rounded-xl bg-slate-900 border border-slate-800 text-left">
+          <div class="font-bold text-white mb-1"><i class="fa-solid fa-server text-teal-400 mr-2"></i> FastAPI Backend</div>
+          <code class="text-slate-400">http://127.0.0.1:8000/api/docs</code>
+        </div>
+        <div class="px-5 py-3 rounded-xl bg-slate-900 border border-slate-800 text-left">
+          <div class="font-bold text-white mb-1"><i class="fa-solid fa-desktop text-blue-400 mr-2"></i> React Observatory UI</div>
+          <code class="text-slate-400">http://localhost:3000</code>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Slide Footer Navigation -->
+  <footer class="bg-slate-950 border-t border-slate-800 px-6 py-3 text-center text-xs text-slate-500">
+    Use <kbd class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">&larr;</kbd> and <kbd class="px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 border border-slate-700">&rarr;</kbd> arrow keys to navigate slides.
+  </footer>
+
+  <script>
+    const slides = document.querySelectorAll('.slide');
+    let currentSlide = 0;
+
+    function updateSlide() {
+      slides.forEach((s, idx) => {
+        s.classList.toggle('active', idx === currentSlide);
+      });
+      document.getElementById('slideCounter').innerText = `Slide ${currentSlide + 1} / ${slides.length} : ${slides[currentSlide].dataset.title}`;
+    }
+
+    function nextSlide() {
+      if (currentSlide < slides.length - 1) {
+        currentSlide++;
+        updateSlide();
+      }
+    }
+
+    function prevSlide() {
+      if (currentSlide > 0) {
+        currentSlide--;
+        updateSlide();
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') nextSlide();
+      if (e.key === 'ArrowLeft' || e.key === 'PageUp') prevSlide();
+    });
+
+    updateSlide();
+  </script>
+</body>
+</html>

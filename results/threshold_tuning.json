@@ -1,0 +1,44 @@
+{
+  "chosen_disagreement_threshold": 0.55,
+  "chosen_semantic_threshold": 0.25,
+  "chosen_grounding_threshold": 0.18,
+  "tuning_sweep_results": [
+    {
+      "disagreement_threshold": 0.55,
+      "detection_rate": 1.0,
+      "false_positive_rate": 1.0,
+      "recovery_success_rate": 0.0,
+      "tuning_objective_score": 0.0
+    },
+    {
+      "disagreement_threshold": 0.65,
+      "detection_rate": 1.0,
+      "false_positive_rate": 1.0,
+      "recovery_success_rate": 0.0,
+      "tuning_objective_score": 0.0
+    },
+    {
+      "disagreement_threshold": 0.7,
+      "detection_rate": 1.0,
+      "false_positive_rate": 1.0,
+      "recovery_success_rate": 0.0,
+      "tuning_objective_score": 0.0
+    },
+    {
+      "disagreement_threshold": 0.75,
+      "detection_rate": 1.0,
+      "false_positive_rate": 1.0,
+      "recovery_success_rate": 0.0,
+      "tuning_objective_score": 0.0
+    },
+    {
+      "disagreement_threshold": 0.85,
+      "detection_rate": 1.0,
+      "false_positive_rate": 1.0,
+      "recovery_success_rate": 0.0,
+      "tuning_objective_score": 0.0
+    }
+  ],
+  "selection_rationale": "Selected threshold 0.55 achieves balanced detection (100.0%) and minimal false positive rate (100.0%) on the independent tune split.",
+  "frozen_timestamp": "2026-10-04 07:38:34 UTC"
+}

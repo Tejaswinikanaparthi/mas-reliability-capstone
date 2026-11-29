@@ -1,0 +1,389 @@
+{
+  "A_baseline": {
+    "n_total": 216,
+    "n_faulty": 204,
+    "n_clean": 12,
+    "detection": {
+      "detected": 0,
+      "total": 204,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0185
+      ],
+      "by_signal": {
+        "sequential": 0,
+        "peer": 0,
+        "both": 0,
+        "none": 204
+      },
+      "by_fault_type": {
+        "drop_field": {
+          "detected": 0,
+          "total": 36,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0964
+          ]
+        },
+        "contradict_claim": {
+          "detected": 0,
+          "total": 36,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0964
+          ]
+        },
+        "wrong_source": {
+          "detected": 0,
+          "total": 24,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.138
+          ]
+        },
+        "fabricated_citation": {
+          "detected": 0,
+          "total": 24,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.138
+          ]
+        },
+        "fabricated_detail": {
+          "detected": 0,
+          "total": 24,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.138
+          ]
+        },
+        "truncate_context": {
+          "detected": 0,
+          "total": 24,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.138
+          ]
+        },
+        "semantic_drift": {
+          "detected": 0,
+          "total": 36,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0964
+          ]
+        }
+      }
+    },
+    "false_positive": {
+      "fp": 0,
+      "total": 12,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.2425
+      ]
+    },
+    "recovery": {
+      "recovered_verified": 0,
+      "eligible": 0,
+      "rate": 0.0,
+      "ci95": [
+        null,
+        null
+      ],
+      "false_recovery_rate": 0.0
+    },
+    "abstention": {
+      "abstained_faulty": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0185
+      ]
+    },
+    "task_accuracy": {
+      "correct": 72,
+      "total": 216,
+      "rate": 0.3333,
+      "ci95": [
+        0.2739,
+        0.3986
+      ]
+    },
+    "latency": {
+      "mean": 0.0466,
+      "median": 0.0459,
+      "p95": 0.0567,
+      "min": 0.0317,
+      "max": 0.1796
+    },
+    "mean_llm_calls": 4.0
+  },
+  "B_sequential_only": {
+    "n_total": 216,
+    "n_faulty": 204,
+    "n_clean": 12,
+    "detection": {
+      "detected": 192,
+      "total": 204,
+      "rate": 0.9412,
+      "ci95": [
+        0.9,
+        0.966
+      ],
+      "by_signal": {
+        "sequential": 192,
+        "peer": 0,
+        "both": 0,
+        "none": 12
+      },
+      "by_fault_type": {
+        "drop_field": {
+          "detected": 24,
+          "total": 36,
+          "rate": 0.6667,
+          "ci95": [
+            0.5033,
+            0.7979
+          ]
+        },
+        "contradict_claim": {
+          "detected": 36,
+          "total": 36,
+          "rate": 1.0,
+          "ci95": [
+            0.9036,
+            1.0
+          ]
+        },
+        "wrong_source": {
+          "detected": 24,
+          "total": 24,
+          "rate": 1.0,
+          "ci95": [
+            0.862,
+            1.0
+          ]
+        },
+        "fabricated_citation": {
+          "detected": 24,
+          "total": 24,
+          "rate": 1.0,
+          "ci95": [
+            0.862,
+            1.0
+          ]
+        },
+        "fabricated_detail": {
+          "detected": 24,
+          "total": 24,
+          "rate": 1.0,
+          "ci95": [
+            0.862,
+            1.0
+          ]
+        },
+        "truncate_context": {
+          "detected": 24,
+          "total": 24,
+          "rate": 1.0,
+          "ci95": [
+            0.862,
+            1.0
+          ]
+        },
+        "semantic_drift": {
+          "detected": 36,
+          "total": 36,
+          "rate": 1.0,
+          "ci95": [
+            0.9036,
+            1.0
+          ]
+        }
+      }
+    },
+    "false_positive": {
+      "fp": 12,
+      "total": 12,
+      "rate": 1.0,
+      "ci95": [
+        0.7575,
+        1.0
+      ]
+    },
+    "recovery": {
+      "recovered_verified": 192,
+      "eligible": 192,
+      "rate": 1.0,
+      "ci95": [
+        0.9804,
+        1.0
+      ],
+      "false_recovery_rate": 0.5833
+    },
+    "abstention": {
+      "abstained_faulty": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0185
+      ]
+    },
+    "task_accuracy": {
+      "correct": 89,
+      "total": 216,
+      "rate": 0.412,
+      "ci95": [
+        0.3485,
+        0.4787
+      ]
+    },
+    "latency": {
+      "mean": 0.3462,
+      "median": 0.3665,
+      "p95": 0.4975,
+      "min": 0.1109,
+      "max": 0.7105
+    },
+    "mean_llm_calls": 5.1
+  },
+  "C_proposed": {
+    "n_total": 216,
+    "n_faulty": 204,
+    "n_clean": 12,
+    "detection": {
+      "detected": 192,
+      "total": 204,
+      "rate": 0.9412,
+      "ci95": [
+        0.9,
+        0.966
+      ],
+      "by_signal": {
+        "sequential": 167,
+        "peer": 0,
+        "both": 25,
+        "none": 12
+      },
+      "by_fault_type": {
+        "drop_field": {
+          "detected": 24,
+          "total": 36,
+          "rate": 0.6667,
+          "ci95": [
+            0.5033,
+            0.7979
+          ]
+        },
+        "contradict_claim": {
+          "detected": 36,
+          "total": 36,
+          "rate": 1.0,
+          "ci95": [
+            0.9036,
+            1.0
+          ]
+        },
+        "wrong_source": {
+          "detected": 24,
+          "total": 24,
+          "rate": 1.0,
+          "ci95": [
+            0.862,
+            1.0
+          ]
+        },
+        "fabricated_citation": {
+          "detected": 24,
+          "total": 24,
+          "rate": 1.0,
+          "ci95": [
+            0.862,
+            1.0
+          ]
+        },
+        "fabricated_detail": {
+          "detected": 24,
+          "total": 24,
+          "rate": 1.0,
+          "ci95": [
+            0.862,
+            1.0
+          ]
+        },
+        "truncate_context": {
+          "detected": 24,
+          "total": 24,
+          "rate": 1.0,
+          "ci95": [
+            0.862,
+            1.0
+          ]
+        },
+        "semantic_drift": {
+          "detected": 36,
+          "total": 36,
+          "rate": 1.0,
+          "ci95": [
+            0.9036,
+            1.0
+          ]
+        }
+      }
+    },
+    "false_positive": {
+      "fp": 12,
+      "total": 12,
+      "rate": 1.0,
+      "ci95": [
+        0.7575,
+        1.0
+      ]
+    },
+    "recovery": {
+      "recovered_verified": 167,
+      "eligible": 192,
+      "rate": 0.8698,
+      "ci95": [
+        0.8148,
+        0.9102
+      ],
+      "false_recovery_rate": 0.5808
+    },
+    "abstention": {
+      "abstained_faulty": 25,
+      "rate": 0.1225,
+      "ci95": [
+        0.0844,
+        0.1746
+      ]
+    },
+    "task_accuracy": {
+      "correct": 79,
+      "total": 191,
+      "rate": 0.4136,
+      "ci95": [
+        0.3461,
+        0.4845
+      ]
+    },
+    "latency": {
+      "mean": 0.4713,
+      "median": 0.4498,
+      "p95": 0.8623,
+      "min": 0.1456,
+      "max": 1.0661
+    },
+    "mean_llm_calls": 5.08
+  }
+}

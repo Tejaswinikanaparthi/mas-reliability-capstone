@@ -1,0 +1,19 @@
+{
+  "clean_disagreement": {
+    "mean": 0.4443,
+    "median": 0.4456,
+    "p95": 0.4481,
+    "min": 0.4377,
+    "max": 0.4481
+  },
+  "faulty_disagreement": {
+    "mean": 0.4521,
+    "median": 0.4454,
+    "p95": 0.9384,
+    "min": 0.0,
+    "max": 0.9436
+  },
+  "separation_gap": 0.0078,
+  "roc_auc": 0.5045,
+  "disagreement_threshold": 0.55
+}

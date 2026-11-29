@@ -1,0 +1,10 @@
+{
+  "n_runs": 108,
+  "n_questions": 6,
+  "mean_latency_s": 0.549,
+  "mean_llm_calls_per_run": 4.77,
+  "token_usage_available": false,
+  "tokens_per_run_estimate": 1450,
+  "safety_margin_factor": 1.3,
+  "pilot_duration_seconds": 59.47
+}

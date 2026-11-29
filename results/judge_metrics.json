@@ -1,0 +1,7 @@
+{
+  "judge_type": "SciFact Ground Truth + Deterministic Stance Extractor",
+  "accuracy_against_gold": 0.0,
+  "graded_reports": 40,
+  "position_bias_rate": 0.0,
+  "cohen_kappa_stability": 1.0
+}

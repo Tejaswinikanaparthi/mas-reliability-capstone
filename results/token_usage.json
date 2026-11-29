@@ -1,0 +1,13 @@
+{
+  "total_tokens_consumed": 0,
+  "mean_prompt_tokens": 0,
+  "mean_completion_tokens": 0,
+  "mean_total_tokens": 0,
+  "token_usage_available": false,
+  "estimated_tokens_per_run": 1450,
+  "mean_llm_calls": {
+    "A_baseline": 4.0,
+    "B_sequential_only": 5.1,
+    "C_proposed": 5.08
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "correct": 336,
+  "total": 612,
+  "accuracy": 0.549,
+  "by_fault_type": {
+    "drop_field": {
+      "total": 108,
+      "correct": 48
+    },
+    "contradict_claim": {
+      "total": 108,
+      "correct": 48
+    },
+    "wrong_source": {
+      "total": 72,
+      "correct": 48
+    },
+    "fabricated_citation": {
+      "total": 72,
+      "correct": 48
+    },
+    "fabricated_detail": {
+      "total": 72,
+      "correct": 48
+    },
+    "truncate_context": {
+      "total": 72,
+      "correct": 48
+    },
+    "semantic_drift": {
+      "total": 108,
+      "correct": 48
+    }
+  },
+  "by_handoff": {
+    "evidence->validator": {
+      "total": 504,
+      "correct": 336
+    },
+    "planner->evidence": {
+      "total": 72,
+      "correct": 0
+    },
+    "critical->validator": {
+      "total": 36,
+      "correct": 0
+    }
+  }
+}
