@@ -229,8 +229,8 @@ Python · FastAPI · Pydantic · PyTorch · sentence-transformers · scikit-lear
 
 | Name | Contribution |
 |---|---|
-| Karthika | Fault injection and evaluation harness |
 | Kanaparthi Tejaswini | Runtime monitoring and failure attribution |
+| Karthika | Fault injection and evaluation harness |
 | Mahek | LLM-as-a-judge and meta-reliability |
 | Lokesh | Semantic validation and peer consistency |
 
