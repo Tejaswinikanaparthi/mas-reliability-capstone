@@ -116,7 +116,7 @@ mas-reliability-capstone/
 ### 1. Start the backend
 
 ```bash
-git clone https://github.com/<your-username>/mas-reliability-capstone.git
+git clone https://github.com/Tejaswinikanaparthi/mas-reliability-capstone.git
 cd mas-reliability-capstone
 
 python -m venv .venv
@@ -229,8 +229,8 @@ Python · FastAPI · Pydantic · PyTorch · sentence-transformers · scikit-lear
 
 | Name | Contribution |
 |---|---|
-| Karthika | fault injection and evaluation harness_ |
-|Kanaparthi Tejaswini | Runtime monitoring and failure attribution |
+| Karthika | Fault injection and evaluation harness |
+| Kanaparthi Tejaswini | Runtime monitoring and failure attribution |
 | Mahek | LLM-as-a-judge and meta-reliability |
 | Lokesh | Semantic validation and peer consistency |
 
